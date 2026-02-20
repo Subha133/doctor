@@ -1,0 +1,230 @@
+{
+    "doctor": {
+        "name": "Dr. Deepti Arora",
+        "title": "Dr. Deepti Arora",
+        "subtitle": "Sr. Physician & Diabetologist",
+        "description": "Senior Physician & Diabetologist dedicated to providing comprehensive care for diabetes and general health issues. Expert in managing chronic conditions and promoting holistic wellness.",
+        "qualifications": "MBBS, MD",
+        "experience": "10+",
+        "patients": "5K+",
+        "awards": "15+",
+        "heroImage": "/dr.diptiarora.jpg"
+    },
+    "contact": {
+        "phone": "917044232016",
+        "displayPhone": "+91 7044232016",
+        "email": "visualeditstudio@gmail.com",
+        "address": "Kolkata, West Bengal",
+        "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235850.6401089938!2d88.18254117565706!3d22.53540637448263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f882db4908f667%3A0x43e330e68f6c2cbc!2sKolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1709280000000!5m2!1sen!2sin"
+    },
+    "socials": [
+        {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/dr.deepti_arora/",
+            "label": "Instagram",
+            "className": "hover:bg-[#E1306C] hover:text-white"
+        },
+        {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/@Dr.DeeptiArora/shorts",
+            "label": "YouTube",
+            "className": "hover:bg-[#FF0000] hover:text-white"
+        },
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/dr-deepti-arora-95312911/",
+            "label": "LinkedIn",
+            "className": "hover:bg-[#0A66C2] hover:text-white"
+        }
+    ],
+    "message": "Hello Dr. Deepti Arora, I would like to book an appointment.",
+    "appointmentMessage": "*NEW APPOINTMENT BOOKING*%0A%0A*Patient Name:* {name}%0A*Phone Number:* {phone}%0A%0A*Preferred Chamber:* {chamber}%0A*Date:* {date}%0A*Time Slot:* {time}%0A%0APlease confirm this booking.",
+    "meetingRequestMessage": "*APPOINTMENT REQUEST*%0A%0A*Patient Name:* %0A*Age:* %0A*Gender:* %0A*Phone:* %0A*Problem/Symptoms:* %0A%0A*Preferred Chamber:* {chamber}%0A*Location:* {address}%0A%0A*Requested Time Slot (Please Select):*%0A{slots}%0APlease confirm availability.%0AThank you!",
+    "navLinks": [
+        {
+            "label": "Home",
+            "href": "#home"
+        },
+        {
+            "label": "About",
+            "href": "#specialties"
+        },
+        {
+            "label": "Reviews",
+            "href": "#reviews"
+        },
+        {
+            "label": "Schedule",
+            "href": "#schedule"
+        },
+        {
+            "label": "Contact",
+            "href": "#contact"
+        }
+    ],
+    "specialties": [
+        {
+            "id": "diabetes",
+            "title": "Diabetes Care",
+            "desc": "Specialized management of Type 1 and Type 2 diabetes.",
+            "iconName": "Activity"
+        },
+        {
+            "id": "internal",
+            "title": "Internal Medicine",
+            "desc": "Comprehensive adult healthcare for various medical issues.",
+            "iconName": "Stethoscope"
+        },
+        {
+            "id": "preventive",
+            "title": "Preventive Health",
+            "desc": "Health screenings and wellness programs.",
+            "iconName": "Shield"
+        },
+        {
+            "id": "holistic",
+            "title": "Holistic Treatment",
+            "desc": "Integrated approach to patient care and recovery.",
+            "iconName": "Heart"
+        }
+    ],
+    "stats": [
+        {
+            "value": "10+",
+            "label": "Years Experience",
+            "iconName": "Clock"
+        },
+        {
+            "value": "5K+",
+            "label": "Patients Treated",
+            "iconName": "Users"
+        },
+        {
+            "value": "15+",
+            "label": "Awards & Certs",
+            "iconName": "Award"
+        },
+        {
+            "value": "MBBS, MD",
+            "label": "Qualifications",
+            "iconName": "GraduationCap"
+        }
+    ],
+    "reviews": [
+        {
+            "name": "ALL IN ONE BY GURI",
+            "rating": 5,
+            "text": "Is Dr. Amandeep, the sports physiotherapist, still working here? He did a great job helping me with my back stiffness.",
+            "date": "4 months ago"
+        },
+        {
+            "name": "Amarjit Arora",
+            "rating": 5,
+            "text": "Good experience for the fibroscan camp. It was done smoothly and at a very nominal price.",
+            "date": "10 months ago"
+        },
+        {
+            "name": "Singh singh",
+            "rating": 5,
+            "text": "Best Doctor specializing in diabetes consultation with excellent outcomes.",
+            "date": "1 year ago"
+        },
+        {
+            "name": "Silky Arora",
+            "rating": 5,
+            "text": "Dr Deepti has been a great guide and my all-time savior. Everytime I come to her, she solves my problem within minutes... highly recommended",
+            "date": "1 year ago"
+        },
+        {
+            "name": "anil raj Mohan",
+            "rating": 5,
+            "text": "Excellent doctor with all round advice on various trivial to very serious problems.",
+            "date": "1 year ago"
+        },
+        {
+            "name": "Sowmya Manohar",
+            "rating": 5,
+            "text": "I consulted with Dr.Deepti once in 2019 for my son. Her recommendation was more effective than what was prescribed by my son's pediatrician. This happened more than once.After that, there was no looking back. I have started to reach out to her for myself, and my parents as well. She is my go-to Doctor. I find her to be an extremely kind and empathetic soul.",
+            "date": "1 year ago"
+        },
+        {
+            "name": "Ashok Acharya",
+            "rating": 5,
+            "text": "Perceptive diagnosis and holistic treatment need I say more?",
+            "date": "1 year ago"
+        },
+        {
+            "name": "Mohammad Ehteshamul Haque",
+            "rating": 5,
+            "text": "I highly recommend Dr. Deepti's diabetes clinic, which is well-equipped in-house testing devices. Dr. Deepti is not only excellent in her treatment approach but also offers practical dietary advice. It's the best diabetes management program I've experienced.",
+            "date": "1 year ago"
+        },
+        {
+            "name": "Sunita A.",
+            "rating": 5,
+            "text": "She is a wonderful doctor with great attitude and kindness. She listens to you with patience and her treatment is excellent.",
+            "date": "1 year ago"
+        },
+        {
+            "name": "Swati Malik",
+            "rating": 5,
+            "text": "I am impressed with Dr. Arora’s expertise, empathy and her approach to each patient. Highly recommended",
+            "date": "1 year ago"
+        }
+    ],
+    "schedule": [
+        {
+            "chamber": "Main Clinic",
+            "address": "Kolkata, West Bengal",
+            "schedule": [
+                {
+                    "day": "Monday - Friday",
+                    "time": "10:00 AM – 6:00 PM"
+                },
+                {
+                    "day": "Saturday",
+                    "time": "10:00 AM – 2:00 PM"
+                }
+            ]
+        }
+    ],
+    "booking": {
+        "chambers": [
+            {
+                "id": "main",
+                "name": "Main Clinic",
+                "address": "Kolkata, West Bengal"
+            }
+        ],
+        "timeSlots": [
+            "10:00 AM",
+            "10:30 AM",
+            "11:00 AM",
+            "11:30 AM",
+            "12:00 PM",
+            "3:00 PM",
+            "3:30 PM",
+            "4:00 PM",
+            "4:30 PM",
+            "5:00 PM"
+        ]
+    },
+    "media": [
+        {
+            "src": "/Can Diabetes Be Reversed The Truth About Prediabetes vs. DiabetesBahut log poochte hain —kya dia.mp4",
+            "type": "video"
+        },
+        {
+            "src": "/HbA1c 11.2 se 6.9 sirf 3 mahino mein lana magic nahi, sahi treatment aur disciplined lifestyle k.mp4",
+            "type": "video"
+        },
+        {
+            "src": "/Insulin resistance koi sudden diagnosis nahi, balki ek slow process hai jo saalon pehle start ho.mp4",
+            "type": "video"
+        },
+        {
+            "src": "/Kya aapka HbA1c normal hai aur aap soch rahe hain ki diabetes ka risk khatam ho gaya Reality yeh.mp4",
+            "type": "video"
+        }
+    ]
+}
